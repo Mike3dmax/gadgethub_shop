@@ -1,0 +1,28 @@
+/*
+Theme Name: GadgetHub Theme
+Theme URI: https://gadgethub.test
+Author: GadgetHub Web Team
+Author URI: https://gadgethub.test
+Description: GadgetHub Store is a premium, conversion-focused WooCommerce theme built for a modern tech and gadgets retailer. It includes a dynamic bento homepage, powerful product filtering, a custom checkout flow, and an account area with downloadable invoices.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 7.1
+Requires PHP: 8.0
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: gadgethub
+Tags: e-commerce, electronics, technology, woocommerce, custom-colors, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+*/
+
+/*
+ * The visual stylesheet lives in assets/css/main.css and is enqueued in
+ * inc/enqueue.php. This file exists for the WordPress theme header and a small
+ * set of brand tokens that remain available even when theme CSS is disabled.
+ */
+:root {
+  --gh-ink: #111827;
+  --gh-violet: #7C3AED;
+  --gh-blue: #2563EB;
+  --gh-paper: #FFFFFF;
+  --gh-mist: #F3F4F6;
+}
